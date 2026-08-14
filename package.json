@@ -1,0 +1,7 @@
+{
+  "name": "belief-fitness",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
