@@ -1,0 +1,20 @@
+[
+  {
+    "id": "recomp",
+    "file": "recomp.html",
+    "title": "Body Recomposition",
+    "tagline": "12 Weeks · 5 Days",
+    "accent": "recomp",
+    "desc": "Build muscle, lose fat. Push · Pull · Legs · Upper · Lower — trap-free, shoulder-friendly.",
+    "chips": ["3 phases", "Progressive overload", "Nutrition targets"]
+  },
+  {
+    "id": "athletic",
+    "file": "athletic.html",
+    "title": "Athletic Power System",
+    "tagline": "12 Weeks · 5 Days",
+    "accent": "athletic",
+    "desc": "Speed, explosiveness & injury-resistance for court & field sport. Accel · decel · reactive power.",
+    "chips": ["Sport-transfer", "Rotational power", "No bench / DB press"]
+  }
+]
